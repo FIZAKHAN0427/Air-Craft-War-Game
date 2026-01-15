@@ -18,6 +18,10 @@ A simple and engaging aircraft war game built with HTML, CSS, and JavaScript. �
 
 No additional dependencies or installations are required. ✅
 
+## 🎮 Live Demo
+
+Play the game online: [https://fizakhan0427.github.io/Air-Craft-War-Game/](https://fizakhan0427.github.io/Air-Craft-War-Game/) 🚀
+
 ## 🎯 How to Play
 
 1. Open `index.html` in your web browser 🌐
